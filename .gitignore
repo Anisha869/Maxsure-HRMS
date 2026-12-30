@@ -1,0 +1,20 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Database and uploads
+uploads/
+*.sql
+*.dump
+
+# Logs and temporary files
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
